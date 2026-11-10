@@ -4,7 +4,7 @@ layout: homepage
 
 ## Bio
 
-I am a post-baccalaureate research assistant at Reed College in Portland, Oregon. I graduated from Reed College with a degree in mathematics-computer science in May 2026 (with minors in dance and linguistics), and have worked as a research assistant since then. Outside the world of academia, I am a competitive Scottish Highland dancer (no, it is not the same as Riverdance). I have placed top five at the national championship four times (2023-2026). and placed top 20 at the world championship in 2023. I dabble in other forms of dance such as Tap, Ballet, and Contemporary as well.
+I am a post-baccalaureate research assistant at Reed College in Portland, Oregon. I graduated from Reed College with a degree in mathematics-computer science in May 2026 (with minors in dance and linguistics), and have worked as a research assistant since then. Outside the world of academia, I am a competitive Scottish Highland dancer (no, it is not the same as Riverdance). I have placed top five at the national championship four times (2023-2026), and I placed top 20 at the world championship in 2023. I dabble in other forms of dance such as Tap, Ballet, and Contemporary as well.
 
 
 ## Research Interests
