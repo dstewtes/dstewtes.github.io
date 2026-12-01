@@ -2,8 +2,8 @@ main:
 
   - title: Differentially Private Average Treatment Effect Estimation by Propensity Score Blocking
     authors: <strong>Duncan Stewardson</strong>, Grayson W. White, Adam Groce
-    conference_short: #
-    conference: In submission
+    conference_short: AAAI
+    conference: 2027 AAAI Conference on Artificial Intelligence
     arXiv: https://arxiv.org/abs/2609.09536
     code: https://github.com/dstewtes/DP-ATE-by-Blocking
     package: https://pypi.org/project/dpate/
